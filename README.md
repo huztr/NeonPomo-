@@ -52,6 +52,11 @@
 
 本项目的设计、代码编写、测试验证与文档整理工作均由 **Google Gemini** 完成。
 
+## 👥 贡献者
+
+- [@huztr](https://github.com/huztr) — 项目发起与产品规划
+- **Google Gemini** (`gemini-code-assist[bot]`) — 架构设计、代码实现、测试与文档编写
+
 ## 📄 开源协议
 
 本项目基于 [MIT License](LICENSE) 开源。
