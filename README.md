@@ -1,34 +1,52 @@
-# NeonPomo-
-NeonPomo —— Gemini 驱动的莫奈美学智能番茄钟
-NeonPomo 是一款基于 Kotlin 与 Jetpack Compose（Material 3）打造的原生 Android 番茄钟应用。它将经典番茄工作法、Google Gemini AI 任务规划与专注教练以及莫奈动态取色与自定义壁纸融为一体，帮助你告别拖延、理清计划，在赏心悦目的界面中高效进入心流状态。
+<div align="center">
 
-核心功能亮点
-1. 专注番茄钟
-三阶段科学节奏：支持「深度专注」「短休息」「长休息」自由切换与自动轮转，每完成 4 个专注番茄自动进入长休息，环形进度条与周期圆点清晰呈现当前进度。
-灵活自定义时长与提醒：自由调节专注（5–90 分钟）、短休（1–30 分钟）、长休（5–60 分钟）时长，支持计时结束通知、提示音、震动提醒及「自动开始下一阶段」。
-任务联动与今日统计：卡片实时展示当前专注任务进度、今日完成番茄数与累计专注分钟数，并内置「Gemini 专注贴士」，随时为你生成贴合当前状态的一句话鼓励或休息建议。
-2. Gemini AI 自动制定任务 & 目标拆解
-AI 自动制定任务：
-支持直接描述目标、留空交由 AI 智能规划，或一键套用 5 种常用场景（高效学习、开发冲刺、写作创作、整理复盘、防拖延启动）。
-结合当前时段、可用时长（1–4 小时自动换算番茄预算）、精力状态（精力充沛 / 状态平稳 / 精力偏低）以及现有未完成待办，自动生成包含规划思路、优先级（高/中/低）、分类标签、阶段提示与执行建议的 3–6 项番茄任务。
-支持生成后预览、勾选删减、微调单任务番茄数、追加或替换待办，也支持开启「生成后直接自动加入任务清单」实现全自动规划。
-AI 任务拆解：输入单个复杂大目标，一键拆分为 3–6 个适合番茄钟落地的具体小步骤。
-清爽任务清单：支持手动添加任务、设置预计番茄数、勾选完成，点击任意任务即可设为当前番茄专注目标。
-3. Gemini 专属 AI 专注教练
-懂你当前状态的对话助手：多轮对话自动感知你的当前计时阶段、正在进行的任务、今日专注成果与待办数量，回答更贴合当下处境。
-一键快捷指令：内置「自动制定任务」「今日复盘（根据当日番茄数据生成亮点、效率观察与下一步建议）」「开工建议」「克服拖延」「休息放松」等高频入口。
-4. 莫奈动态取色与自定义壁纸
-三种主题取色模式：
-壁纸莫奈取色（Android 8.0+ 通用）：从你的自定义壁纸自动提取 5 组莫奈主色板，点选色圆即可实时切换整套 Material 3 配色。
-系统莫奈取色（Android 12+）：实时跟随手机系统壁纸的 Material You 动态主题。
-默认霓虹配色：经典的霓虹番茄红与 Gemini 靛蓝组合。
-沉浸壁纸视觉：支持从相册导入任意壁纸作为背景，自由调节遮罩浓度与毛玻璃模糊度（Android 12+），搭配浅色 / 深色 / 跟随系统外观与半透明卡片，兼顾美观与文字可读性。
-5. 本地隐私与灵活 API 配置
-数据本地存储：Gemini API Key、任务清单与专注记录仅保存在本机，不上传第三方服务器。
-高度可配：支持快捷切换常用 Gemini 模型或手动填写自定义模型名，支持自定义 API Base URL（兼容代理/中转地址），并提供「测试连接」一键检测可用性与响应耗时。
-三步快速上手
-配置 AI（可选）：打开「设置」→ 填入你的 Google AI Studio Gemini API Key（可按需修改模型或 Base URL）→ 点击「测试连接」确认就绪。
-定制外观：在「设置」中选择喜欢的相册壁纸，挑选提取出的莫奈主色，调节遮罩与模糊度打造专属氛围。
-开始专注：在「任务」页点击 「AI 自动制定任务」 生成今日番茄计划并一键加入，回到「番茄钟」页点击开始即可投入专注；结束后可在「AI 教练」页一键生成 「今日复盘」。
-精简版一句话简介（适合分享 / 简介栏）
-NeonPomo 是一款接入 Google Gemini 的莫奈美学 Android 番茄钟应用。支持自定义壁纸实时提取莫奈动态主题色，内置 AI 自动制定任务、大目标智能拆解、多轮专注教练与今日效率复盘，帮你用更低阻力进入高效专注。
+# 🍅 NeonPomo
+
+**接入 Google Gemini API 的莫奈美学原生 Android 智能番茄钟**
+
+[![Release](https://img.shields.io/github/v/release/huztr/NeonPomo-?color=ff5a4e&style=flat-square)](https://github.com/huztr/NeonPomo-/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/huztr/NeonPomo-/releases)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+[下载最新安装包 (Releases)](https://github.com/huztr/NeonPomo-/releases/latest) · [反馈建议 (Issues)](https://github.com/huztr/NeonPomo-/issues)
+
+</div>
+
+---
+
+## ✨ 项目简介
+
+**NeonPomo** 是一款基于 Kotlin 与 Jetpack Compose（Material 3）打造的原生 Android 番茄钟应用。它将**经典番茄工作法**、**Google Gemini AI 任务规划与专注教练**、**本地专注音乐播放**以及**莫奈动态取色与自定义壁纸美学**融为一体，帮助你低阻力进入高效专注。
+
+## 🚀 核心功能
+
+- **⏱️ 智能番茄计时**：支持深度专注、短休息、长休息自动轮转（每 4 个专注番茄自动长休）与时长自定义，提供环形动态进度条、结束通知/提示音/震动提醒、今日统计以及 Gemini 专注贴士。
+- **🤖 Gemini AI 自动制定任务 & 目标拆解**：
+  - 结合目标描述或 5 种快捷场景预设、当前时段、可用时长（自动换算番茄预算）、精力状态及现有待办，自动生成带规划思路、优先级（高/中/低）、分类标签与执行建议的番茄清单，支持预览微调或自动加入。
+  - 支持将单个大目标一键拆解为 3~6 个可执行番茄子步骤。
+- **💬 AI 专注教练**：支持感知当前计时状态与待办的多轮对话，内置开工建议、克服拖延、休息放松与基于当日数据的「今日复盘」。
+- **🎵 本地专注音乐播放**：支持多选导入本地音频（MP3 / FLAC / M4A / WAV 等）或一键扫描手机媒体库批量添加，提供进度拖动、独立音量、列表循环 / 单曲循环 / 随机播放、番茄钟页迷你控制条，以及「开始专注自动播放 / 暂停或休息自动暂停」联动。
+- **🎨 莫奈动态取色与自定义壁纸**：支持相册导入自定义壁纸并自动提取 5 组莫奈主色板（Android 8.0+ 通用），兼容 Android 12+ 系统动态取色与默认霓虹配色；支持调节壁纸遮罩浓度、毛玻璃模糊度与浅/深色外观。
+- **🔒 本地隐私与灵活配置**：Gemini API Key、任务、音乐列表与专注记录仅保存在本机 DataStore；支持预设与自定义模型名称、可选自定义 API Base URL（代理/中转地址）与一键连通性测试。
+
+## 📦 安装与快速上手
+
+1. 前往 [**Releases 页面**](https://github.com/huztr/NeonPomo-/releases/latest) 下载最新的 `NeonPomo-v1.0.0-debug.apk` 并安装（支持 Android 8.0 及以上）。
+2. （可选）打开应用进入 **设置 → Gemini API 配置**，填入从 Google AI Studio 获取的 `API Key`，按需配置模型或 Base URL 并点击 **测试连接**。
+3. 在 **设置** 中选择喜欢的壁纸与莫奈主色，在 **音乐** 页添加本地音频，在 **任务** 页点击 **「AI 自动制定任务」** 即可开始专注！
+
+## 🛠️ 技术栈与本地构建
+
+- **核心技术**：Kotlin 2.0.21 · Jetpack Compose (Material 3) · Navigation Compose · DataStore Preferences · OkHttp · Coroutines · Android MediaPlayer
+- **编译环境**：JDK 17+ · Android SDK API 35（`minSdk = 26`，`compileSdk = 35`，`targetSdk = 35`）
+
+```bash
+# 运行单元测试并构建 Debug APK
+./gradlew testDebugUnitTest assembleDebug
+```
+
+## 📄 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
